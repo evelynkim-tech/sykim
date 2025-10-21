@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hana & Nezzi - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <span class="logo-icon">🐱</span>
+                    <span class="logo-text">Hana & Nezzi</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search posts, photos..." id="search-input">
+                </div>
+            </div>
+            <div class="nav-right">
+                <button class="nav-icon-btn" title="Home">🏠</button>
+                <button class="nav-icon-btn" title="Notifications">🔔</button>
+                <button class="nav-icon-btn" title="Messages">💬</button>
+                <div class="nav-profile">
+                    <img src="images/profile.jpg" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="profile-card">
+                    <div class="profile-cover"></div>
+                    <div class="profile-info">
+                        <img src="images/profile.jpg" alt="Hana & Nezzi" class="profile-avatar">
+                        <h2 class="profile-name">Hana & Nezzi</h2>
+                        <p class="profile-subtitle">Korean Shorthair Cats</p>
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">2.5K</div>
+                                <div class="stat-label">Followers</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">342</div>
+                                <div class="stat-label">Posts</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" id="years-count">5</div>
+                                <div class="stat-label">Years</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Quick Links</h3>
+                <ul class="sidebar-menu">
+                    <li class="menu-item active">
+                        <span class="menu-icon">📱</span>
+                        <span class="menu-text">Feed</span>
+                    </li>
+                    <li class="menu-item">
+                        <span class="menu-icon">📸</span>
+                        <span class="menu-text">Photos</span>
+                    </li>
+                    <li class="menu-item">
+                        <span class="menu-icon">▶️</span>
+                        <span class="menu-text">Videos</span>
+                    </li>
+                    <li class="menu-item">
+                        <span class="menu-icon">❤️</span>
+                        <span class="menu-text">Favorites</span>
+                    </li>
+                    <li class="menu-item">
+                        <span class="menu-icon">⚙️</span>
+                        <span class="menu-text">Settings</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">About</h3>
+                <div class="about-info">
+                    <div class="info-row">
+                        <span class="info-icon">🐾</span>
+                        <span class="info-text">Korean Shorthair</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">🎂</span>
+                        <span class="info-text">Born in 2018</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">✨</span>
+                        <span class="info-text">Adopted 2020</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">📍</span>
+                        <span class="info-text">Seoul, Korea</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <!-- Post Composer -->
+            <div class="card post-composer">
+                <div class="composer-header">
+                    <img src="images/profile.jpg" alt="Profile" class="composer-avatar">
+                    <input type="text" placeholder="What's on your mind, Hana & Nezzi?" class="composer-input">
+                </div>
+                <div class="composer-actions">
+                    <button class="composer-btn">📷 Photo</button>
+                    <button class="composer-btn">▶️ Video</button>
+                    <button class="composer-btn">😊 Feeling</button>
+                </div>
+            </div>
+
+            <!-- Post Card 1 - Meet Hana -->
+            <div class="card post-card">
+                <div class="post-header">
+                    <img src="https://cataas.com/cat/cute?width=50&height=50" alt="Hana" class="post-avatar">
+                    <div class="post-info">
+                        <h3 class="post-author">
+                            <span class="name-highlight" id="hana">Hana</span>
+                        </h3>
+                        <p class="post-time">2 hours ago • 📍 Seoul</p>
+                    </div>
+                    <button class="post-menu-btn">⋯</button>
+                </div>
+                <div class="post-content">
+                    <p class="post-text">온화하고 사랑스러운 언니 고양이 🤍<br>창가에서 햇빛 쬐는 게 제일 좋아요 ☀️</p>
+                    <div class="post-image">
+                        <img src="images/hana.jpg" alt="Hana">
+                    </div>
+                </div>
+                <div class="post-stats">
+                    <span class="stat-likes">❤️ 342 likes</span>
+                    <span class="stat-comments">💬 28 comments</span>
+                    <span class="stat-shares">🔗 12 shares</span>
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn">❤️ Like</button>
+                    <button class="action-btn">💬 Comment</button>
+                    <button class="action-btn">🔗 Share</button>
+                </div>
+            </div>
+
+            <!-- Post Card 2 - Meet Nezzi -->
+            <div class="card post-card">
+                <div class="post-header">
+                    <img src="https://cataas.com/cat?width=50&height=50" alt="Nezzi" class="post-avatar">
+                    <div class="post-info">
+                        <h3 class="post-author">
+                            <span class="name-highlight" id="nezzy">Nezzi</span>
+                        </h3>
+                        <p class="post-time">5 hours ago • 📍 Home</p>
+                    </div>
+                    <button class="post-menu-btn">⋯</button>
+                </div>
+                <div class="post-content">
+                    <p class="post-text">호기심 많고 장난꾸러기 동생 고양이 🧡<br>형광펜을 물고 다니는 게 취미예요 ✏️</p>
+                    <div class="post-image">
+                        <img src="images/nezzi.jpg" alt="Nezzi">
+                    </div>
+                </div>
+                <div class="post-stats">
+                    <span class="stat-likes">❤️ 521 likes</span>
+                    <span class="stat-comments">💬 42 comments</span>
+                    <span class="stat-shares">🔗 18 shares</span>
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn">❤️ Like</button>
+                    <button class="action-btn">💬 Comment</button>
+                    <button class="action-btn">🔗 Share</button>
+                </div>
+            </div>
+
+            <!-- Photo Gallery Card -->
+            <div class="card gallery-card">
+                <div class="card-header">
+                    <h3 class="card-title">📸 Recent Photos</h3>
+                    <a href="#" class="view-all-link">View All →</a>
+                </div>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="images/photo1.jpg" alt="Photo 1">
+                        <div class="photo-overlay">
+                            <span>❤️ 234</span>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/photo2.jpg" alt="Photo 2">
+                        <div class="photo-overlay">
+                            <span>❤️ 189</span>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/photo3.jpg" alt="Photo 3">
+                        <div class="photo-overlay">
+                            <span>❤️ 412</span>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/photo4.jpg" alt="Photo 4">
+                        <div class="photo-overlay">
+                            <span>❤️ 356</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <!-- Social Links Widget -->
+            <div class="widget">
+                <h3 class="widget-title">🔗 Connect With Us</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" class="social-link instagram">
+                        <span class="social-icon">📷</span>
+                        <div class="social-info">
+                            <strong>Instagram</strong>
+                            <small>@hana_nezzi</small>
+                        </div>
+                        <span class="social-arrow">→</span>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" class="social-link youtube">
+                        <span class="social-icon">▶️</span>
+                        <div class="social-info">
+                            <strong>YouTube</strong>
+                            <small>Daily Vlogs</small>
+                        </div>
+                        <span class="social-arrow">→</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-link tiktok">
+                        <span class="social-icon">🎵</span>
+                        <div class="social-info">
+                            <strong>TikTok</strong>
+                            <small>Short Videos</small>
+                        </div>
+                        <span class="social-arrow">→</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-link blog">
+                        <span class="social-icon">📝</span>
+                        <div class="social-info">
+                            <strong>Blog</strong>
+                            <small>Stories & Tips</small>
+                        </div>
+                        <span class="social-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Trending Widget -->
+            <div class="widget">
+                <h3 class="widget-title">🔥 Trending</h3>
+                <div class="trending-list">
+                    <div class="trending-item">
+                        <span class="trending-rank">#1</span>
+                        <div class="trending-info">
+                            <div class="trending-topic">Cat Treats</div>
+                            <div class="trending-posts">2.3K posts</div>
+                        </div>
+                    </div>
+                    <div class="trending-item">
+                        <span class="trending-rank">#2</span>
+                        <div class="trending-info">
+                            <div class="trending-topic">Catnip Time</div>
+                            <div class="trending-posts">1.8K posts</div>
+                        </div>
+                    </div>
+                    <div class="trending-item">
+                        <span class="trending-rank">#3</span>
+                        <div class="trending-info">
+                            <div class="trending-topic">Sunbathing</div>
+                            <div class="trending-posts">1.5K posts</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suggested Widget -->
+            <div class="widget">
+                <h3 class="widget-title">💡 You Might Like</h3>
+                <div class="suggested-list">
+                    <div class="suggested-item">
+                        <img src="https://cataas.com/cat/cute?width=40&height=40&v=1" alt="Cat 1" class="suggested-avatar">
+                        <div class="suggested-info">
+                            <div class="suggested-name">Mochi Cat</div>
+                            <div class="suggested-followers">1.2K followers</div>
+                        </div>
+                        <button class="follow-btn">Follow</button>
+                    </div>
+                    <div class="suggested-item">
+                        <img src="https://cataas.com/cat?width=40&height=40&v=2" alt="Cat 2" class="suggested-avatar">
+                        <div class="suggested-info">
+                            <div class="suggested-name">Fluffy Life</div>
+                            <div class="suggested-followers">890 followers</div>
+                        </div>
+                        <button class="follow-btn">Follow</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="widget footer-widget">
+                <p class="footer-text">© 2025 Hana & Nezzi</p>
+                <p class="footer-links">
+                    <a href="#">About</a> • 
+                    <a href="#">Help</a> • 
+                    <a href="#">Privacy</a>
+                </p>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
